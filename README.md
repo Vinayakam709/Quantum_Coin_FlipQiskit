@@ -1,5 +1,5 @@
 # Quantum_Coin_FlipQiskit
-A beginner-level quantum computing project using Python and Qiskit to simulate quantum coin flips and random number generation.
+A quantum computing project using Python and Qiskit to simulate quantum coin flips and random number generation.
 Quantum Coin Flip and Random Number Generator Using Qiskit
 
 Project Overview
@@ -120,6 +120,6 @@ Future Scope
 
 Conclusion
 
-This project provides a beginner-friendly introduction to quantum computing using Python and Qiskit. It demonstrates how quantum superposition and measurement can be used to generate probabilistic binary outcomes and random numbers through simulation.
+This project provides a introduction to quantum computing using Python and Qiskit. It demonstrates how quantum superposition and measurement can be used to generate probabilistic binary outcomes and random numbers through simulation.
 
 Developed as part of the IBM SkillsBuild 1M1B Internship Project.
